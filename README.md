@@ -14,7 +14,8 @@ Now studying for a master's degree.
 
 [2026]-Updated 
 Hi, I'm Nanda!
-- I've been working as a Machine Learning Engineer for 3 years, and I'm currently working as a Mobile Engineer specializing in Kotlin and Swift.
+- I've been finished my Master's degree and working as a Machine Learning Engineer for 3 years,
+- but currently working as a Mobile Engineer specializing in Kotlin and Swift.
 - I'm still exploring and experimenting with open-source models while continuing to learn more about Machine Learning.
 - And yes, I've officially stopped drawing. 
 
